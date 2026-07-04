@@ -1,0 +1,46 @@
+## .NET / Visual Studio / Rider
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+*.userosscache
+*.sln.docstates
+
+## Banco de dados SQLite (dados locais, não devem ser versionados)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+## Resultados de build e publicação
+[Dd]ebug/
+[Rr]elease/
+publish/
+*.dll
+*.pdb
+
+## Ferramentas EF Core / logs
+*.log
+
+## Node / React / Vite
+node_modules/
+dist/
+build/
+.vite/
+*.local
+
+## Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+## Sistema operacional
+.DS_Store
+Thumbs.db
+
+## Resultados de testes
+[Tt]est[Rr]esult*/
+coverage/
